@@ -1,0 +1,5 @@
+// Version: 1.0.0
+type EmergencyContact__839987903 = {email : Text; phone : Text};
+actor {
+  stable var emergencyContact : ?EmergencyContact__839987903
+};

@@ -1,0 +1,21 @@
+{
+  "overview": "A mobile web app for emergency distress situations. Press the Emergency Call button to instantly open the phone dialer with your saved emergency number and send an email alert simultaneously. Configure your emergency contact in the Settings page.",
+  "features": [
+    "Large Emergency Call button that opens phone dialer instantly",
+    "Simultaneous email alert sent to saved contact",
+    "Settings page to save emergency phone number and email",
+    "Persistent contact storage across sessions",
+    "Mobile-optimized with large touch targets",
+    "Graceful error if settings are incomplete"
+  ],
+  "category": "productivity",
+  "tags": [
+    "safety",
+    "emergency",
+    "distress",
+    "mobile",
+    "communication",
+    "alert"
+  ],
+  "last_updated": "2026-04-10T21:06:11.369Z"
+}

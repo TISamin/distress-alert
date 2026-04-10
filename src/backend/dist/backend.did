@@ -1,0 +1,15 @@
+type EmergencyContact = 
+ record {
+   email: text;
+   phone: text;
+ };
+type AlertResult = 
+ variant {
+   err: text;
+   ok;
+ };
+service : {
+  getContact: () -> (opt EmergencyContact) query;
+  sendAlert: () -> (AlertResult);
+  setContact: (phone: text, email: text) -> ();
+}
